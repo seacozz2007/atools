@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-atools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "atools: sendvoice/sendimg wrappers for OpenClaw",
+  "bin": {
+    "atools": "bin/atools.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/install-bin.js"
+  }
+}
+
